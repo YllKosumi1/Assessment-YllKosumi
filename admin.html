@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VideoStream Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/admin.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="js/app.js"></script>
+</head>
+<body>
+<div class="navbar">
+  <div class="nav-left">
+    ☰
+    <span class="logo">VideoStream Admin</span>
+  </div>
+
+  <div class="nav-right">
+    <span id="adminUserName"></span> ⤴
+    <button onclick="handleLogout()" style="margin-left: 15px; padding: 8px 15px; background: #fee; color: #c33; border: none; border-radius: 5px; cursor: pointer;">Log Out</button>
+  </div>
+</div>
+<div class="admin-container">
+
+  <div class="tabs">
+    <div class="tab active" data-tab="videos">🎥 Videos</div>
+    <div class="tab" data-tab="bookmarks">🔖 Bookmarks</div>
+    <div class="tab" data-tab="annotations">💬 Annotations</div>
+  </div>
+
+  <div class="tab-content active" id="videos">
+    <h3>All Videos (<span id="videosCount">0</span>)</h3>
+
+    <div class="table">
+      <div class="table-header">
+        <div>Thumbnail</div>
+        <div>Title</div>
+        <div>Uploader</div>
+        <div>Upload Date</div>
+        <div>Views</div>
+        <div>Actions</div>
+        <div>Delete</div>
+      </div>
+
+      <div id="videosTableBody">
+      </div>
+
+    </div>
+  </div>
+
+  <div class="tab-content" id="bookmarks">
+    <h3>All Bookmarks (<span id="bookmarksCount">0</span>)</h3>
+
+    <div class="table">
+      <div class="table-header">
+        <div>User</div>
+        <div>Video Title</div>
+        <div>Bookmarked Date</div>
+      </div>
+
+      <div id="bookmarksTableBody">
+      </div>
+
+    </div>
+  </div>
+
+  <div class="tab-content" id="annotations">
+    <h3>All Annotations (<span id="annotationsCount">0</span>)</h3>
+
+    <div class="table">
+      <div class="table-header">
+        <div>User</div>
+        <div>Video Title</div>
+        <div>Annotation</div>
+        <div>Timestamp</div>
+        <div>Annotated Date</div>
+      </div>
+
+      <div id="annotationsTableBody">
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

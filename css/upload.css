@@ -1,0 +1,187 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #e7dccb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.upload-container {
+  width: 700px;
+  background: #f4efe7;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+.upload-header {
+  background: #2e2f33;
+  color: white;
+  padding: 30px;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.upload-icon {
+  font-size: 22px;
+}
+
+.upload-header h2 {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.upload-header p {
+  font-size: 14px;
+  color: #cfcfcf;
+}
+
+.upload-body {
+  padding: 30px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+.label span {
+  color: red;
+}
+
+.upload-box {
+  border: 2px dashed #d3c5ad;
+  border-radius: 15px;
+  height: 200px;
+  position: relative;
+  background: #f9f6f1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.upload-box:hover {
+  border-color: #2e2f33;
+}
+
+.upload-box input {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.upload-inner {
+  text-align: center;
+}
+
+.circle-icon {
+  width: 60px;
+  height: 60px;
+  background: #2e2f33;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px auto;
+  font-size: 24px;
+}
+
+.main-text {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.sub-text {
+  font-size: 14px;
+  color: #777;
+}
+
+.title-input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 2px solid #d3c5ad;
+  background: #f9f6f1;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.title-input:focus {
+  border-color: #2e2f33;
+}
+
+.button-row {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.upload-btn {
+  flex: 1;
+  margin-right: 20px;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: #9b9b9b;
+  color: white;
+  font-size: 15px;
+  cursor: not-allowed;
+  transition: 0.3s;
+}
+
+.upload-btn.active {
+  background: #2e2f33;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  padding: 12px 25px;
+  border-radius: 12px;
+  border: 2px solid #d3c5ad;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cancel-btn:hover {
+  background: #eae3d8;
+}
+
+.upload-message {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.upload-message.success {
+  background: #efe;
+  color: #3c3;
+  border: 1px solid #cfc;
+}
+
+.upload-message.error {
+  background: #fee;
+  color: #c33;
+  border: 1px solid #fcc;
+}
